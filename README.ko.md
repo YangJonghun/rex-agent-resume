@@ -185,3 +185,7 @@ curl -fsSL https://raw.githubusercontent.com/YangJonghun/rex-agent-resume/main/i
 ## 크레딧
 
 에이전트별 재개 명령, 훅과 플러그인 규칙, 프로세스 판별, 설치 위치는 [herdr](https://github.com/herdrdev/herdr) v0.9.5에서 옮겨 왔어요. herdr는 Apache License 2.0을 따라요.
+
+## 라이선스
+
+rex-agent-resume은 [Apache License 2.0](LICENSE)을 따라요.

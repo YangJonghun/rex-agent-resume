@@ -185,3 +185,7 @@ This also deletes `~/.local/share/rex-agent-resume`.
 ## Credits
 
 The per-agent resume commands, hook and plugin rules, process detection, and install targets are ported from [herdr](https://github.com/herdrdev/herdr) v0.9.5, which is licensed under the Apache License 2.0.
+
+## License
+
+rex-agent-resume is licensed under the [Apache License 2.0](LICENSE).
